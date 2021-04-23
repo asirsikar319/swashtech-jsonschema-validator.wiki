@@ -35,3 +35,49 @@ Response :
   },
   "status": "Success"
 }
+
+
+URL : http://localhost:8090/swashtech-api/api/swashtech/jschema/validateSchema
+
+Request :
+{
+  "input": {
+    "id": 1,
+    "name": "Lampshade",
+    "price": 0
+  },
+  "schema": {
+    "$schema": "http://json-schema.org/draft-04/schema#",
+    "title": "Product",
+    "description": "A product from the catalog",
+    "type": "object",
+    "properties": {
+      "id": {
+        "description": "The unique identifier for a product",
+        "type": "integer"
+      },
+      "name": {
+        "description": "Name of the product",
+        "type": "string"
+      },
+      "price": {
+        "type": "number",
+        "minimum": 0,
+        "exclusiveMinimum": true
+      }
+    },
+    "required": [
+      "id",
+      "name",
+      "price"
+    ]
+  }
+}
+
+Response : 
+{
+  "message": [
+    "#/price: 0.0 is not higher than 0"
+  ],
+  "status": "Error"
+}
