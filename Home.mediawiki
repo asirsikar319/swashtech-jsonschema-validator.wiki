@@ -2,7 +2,8 @@ Welcome to the swashtech-jsonschema-validator wiki!
 
 URL : http://localhost:8090/swashtech-api/api/swashtech/jschema/transformJolt
 
-Request : `{
+Request : 
+{
   "input": {
     "restaurant": {
       "rating": {
@@ -25,11 +26,12 @@ Request : `{
       }
     }
   ]
-}`
+}
 
-Response : `{
+Response : 
+{
   "response": {
     "Restaurant Rating": 3
   },
   "status": "Success"
-}`
+}
